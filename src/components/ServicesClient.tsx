@@ -8,22 +8,22 @@ export default function ServicesClient() {
         {
             title: "Bridal Suite",
             price: "From $350",
-            desc: "The ultimate luxury application for your momentous day. This comprehensive package includes an in-depth skin analysis, premium multi-step skin preparation, custom-tailored silk lashes, airbrush perfection, and an extensive touch-up kit designed to keep you utterly flawless from the first tear to the final dance.",
+            desc: "Full-day coverage for your wedding. Includes a skin prep routine, lashes, and a touch-up kit so you look great from ceremony to reception — no touch-ups needed in between.",
         },
         {
             title: "Editorial & Runway",
             price: "From $250",
-            desc: "High-fashion, striking looks conceptualized and tailored specifically for studio lighting, editorial spreads, and high-level productions. Focuses on avant-garde techniques, aggressive highlighting, and striking ocular details.",
+            desc: "Looks made for the camera. Bold, precise, and built for studio lighting — whether that's an editorial spread, a runway show, or a campaign shoot.",
         },
         {
             title: "Event Glamour",
             price: "From $180",
-            desc: "A meticulous soft or full glam transformation depending on your comfort. Highly requested for Galas, Red Carpets, Black-Tie events, or exclusive celebrations. Expect a radiant, camera-ready finish that withstands shifting lighting environments.",
+            desc: "Soft or full glam for events that matter. Galas, red carpets, celebrations — long-wear finish that holds up all night, under any lighting.",
         },
         {
             title: "Private Masterclass",
             price: "$300 / session",
-            desc: "A personalized, intense 2-hour makeup curation class. Learn to elevate your daily routine utilizing techniques mapped precisely to your unique bone structure, eye shape, and skin undertone. Includes a comprehensive product audit of your current vanity.",
+            desc: "A 2-hour one-on-one session. I walk you through techniques that actually work for your face, skin tone, and eye shape — and take an honest look at your current products.",
         }
     ];
 
@@ -40,7 +40,7 @@ export default function ServicesClient() {
                         Curated <br /> <span className="italic text-secondary font-light">Offerings.</span>
                     </h1>
                     <p className="text-secondary text-base font-light leading-relaxed max-w-lg">
-                        We do not merely apply makeup; we orchestrate an experience. All services utilize exclusively high-end, cruelty-free products sourced globally to guarantee maximum longevity and a breathless finish.
+                        Every session uses quality, cruelty-free products. The goal is always the same — makeup that looks great, feels comfortable, and lasts.
                     </p>
                 </motion.div>
 

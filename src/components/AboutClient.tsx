@@ -22,18 +22,18 @@ export default function AboutClient() {
                     className="flex-1 space-y-12 lg:py-20"
                 >
                     <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif text-primary leading-[1] tracking-tight text-balance">
-                        The Visionary of <span className="italic text-secondary font-light">Elegance.</span>
+                        Ten Years of <span className="italic text-secondary font-light">Craft.</span>
                     </h1>
 
                     <div className="space-y-8 max-w-lg">
                         <p className="text-secondary leading-relaxed font-light text-sm md:text-base">
-                            Hi, I'm Oge. For over a decade, I have dedicated myself to mastering the elusive balance between high-end glamour and authentic, breathable beauty. My journey into makeup artistry was born not out of a desire to mask, but to elevate and reveal the exquisite natural canvas of every face I touch.
+                            Hi, I'm Oge. I've been doing makeup professionally for over ten years. I got into it because I love faces — not to cover them up, but to understand them and make the most of what's already there.
                         </p>
                         <p className="text-secondary leading-relaxed font-light text-sm md:text-base">
-                            Operating out of Canada, my studio has become a sanctuary for hundreds of brides, models, and distinguished women seeking an unparalleled aesthetic experience. I believe that makeup is a highly intimate service—it requires trust, precision, and an intuitive understanding of skin, lighting, and longevity.
+                            Based in Canada, I work with brides, models, and anyone who wants to feel genuinely good in their skin. Good makeup takes trust and skill — I take both seriously.
                         </p>
                         <p className="text-secondary leading-relaxed font-light text-sm md:text-base italic text-primary/80">
-                            "Every stroke is intentional. Every tone is harmonized. Your face is the canvas, and I am simply here to illuminate the masterpiece."
+                            "Every choice I make is deliberate. The goal is always to bring out what's already there."
                         </p>
                     </div>
 

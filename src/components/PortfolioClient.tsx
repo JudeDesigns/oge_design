@@ -25,7 +25,7 @@ export default function PortfolioClient() {
                     </h1>
                     <div className="flex items-end">
                         <p className="text-secondary font-light text-sm leading-relaxed max-w-sm">
-                            A carefully curated gallery of our most striking transformations. We pride ourselves on versatility, moving seamlessly between the ethereal glow of a bride to the dramatic, sharp contours demanded by high-fashion editorial.
+                            Work from a decade of sessions — brides, editorials, events, and everything in between.
                         </p>
                     </div>
                 </motion.div>

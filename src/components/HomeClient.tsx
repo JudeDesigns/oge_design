@@ -29,7 +29,7 @@ export default function HomeClient() {
                         className="object-cover object-top opacity-80"
                         priority
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-background via-black/20 to-black/40" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-black/40" />
                 </motion.div>
 
                 <div className="z-10 relative flex flex-col items-center justify-center text-center w-full max-w-5xl mx-auto px-6 mt-16">
@@ -39,7 +39,7 @@ export default function HomeClient() {
                         transition={{ duration: 1, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
                         className="text-white/80 uppercase tracking-[0.3em] text-xs font-semibold mb-8"
                     >
-                        Luxury Artistry in Canada
+                        Makeup Artist · Canada
                     </motion.p>
 
                     <motion.h1
@@ -59,7 +59,7 @@ export default function HomeClient() {
                         className="flex flex-col items-center gap-8"
                     >
                         <p className="text-white/90 text-sm md:text-base max-w-sm font-light tracking-wide leading-relaxed">
-                            An utterly seamless, sophisticated, and premium beauty experience tailored exclusively for your features.
+                            Makeup made for your face. Designed to last.
                         </p>
                         <Link
                             href="/contact"
@@ -81,7 +81,7 @@ export default function HomeClient() {
                         transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
                         className="text-3xl md:text-5xl lg:text-6xl font-serif text-primary leading-tight font-light text-balance"
                     >
-                        "Curation of beauty through intention. Each layer precisely placed, creating a flawless aesthetic unique to your bone structure."
+                        "I see every face on its own terms. My job is to bring out what's already there."
                     </motion.h2>
                     <motion.div
                         initial={{ opacity: 0 }}
@@ -116,26 +116,24 @@ export default function HomeClient() {
                         transition={{ duration: 1 }}
                         className="flex-1 space-y-8"
                     >
-                        <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">The Ritual</h3>
-                        <h2 className="text-4xl md:text-6xl font-serif text-primary leading-tight">More than a service. A sanctuary.</h2>
+                        <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">The Process</h3>
+                        <h2 className="text-4xl md:text-6xl font-serif text-primary leading-tight">More than a session. A conversation.</h2>
                         <div className="space-y-6 text-secondary font-light text-sm md:text-base leading-relaxed">
                             <p>
-                                We believe that true beauty is not about transformation, but revelation.
-                                When you sit in Oge's chair, you enter a space of immense calm and meticulous focus.
+                                Every session starts with a real conversation — your skin, your day, what you actually want.
+                                No assumptions, no template looks.
                             </p>
                             <p>
-                                Every session begins with a comprehensive skin analysis and preparation ritual using
-                                world-renowned, luxury skincare. This ensures your canvas is perfectly hydrated, allowing
-                                the subsequent layers of cosmetics to seamlessly meld with your natural complexion.
+                                Before anything goes on your face, we prep. Good skin underneath means the makeup sits better
+                                and holds longer — without feeling heavy.
                             </p>
                             <p>
-                                The result? A striking, photogenic luster that feels entirely imperceptible on the skin
-                                and lasts from the first photograph to the final dance.
+                                The result: makeup that photographs well, stays put all day, and still feels like you.
                             </p>
                         </div>
                         <div className="pt-8">
                             <Link href="/about" className="inline-flex pb-2 border-b border-primary text-xs uppercase tracking-[0.2em] font-medium text-primary hover:text-accent hover:border-accent transition-colors">
-                                Discover Our Philosophy
+                                About Oge
                             </Link>
                         </div>
                     </motion.div>
@@ -160,7 +158,7 @@ export default function HomeClient() {
                         <div className="absolute bottom-0 left-0 p-8 w-full flex justify-between items-end">
                             <div>
                                 <h3 className="text-white text-3xl font-serif mb-2">Bridal Mastery</h3>
-                                <p className="text-white/80 font-light text-sm max-w-xs leading-relaxed">Flawless, long-lasting applications designed to make you glow endlessly throughout your momentous day.</p>
+                                <p className="text-white/80 font-light text-sm max-w-xs leading-relaxed">Long-wear coverage tailored to your skin. Looks great in photos, holds from morning to reception.</p>
                             </div>
                         </div>
                     </div>
@@ -171,7 +169,7 @@ export default function HomeClient() {
                         <Image src="/images/artist.png" alt="Editorial" fill className="object-cover transition-transform duration-[1.5s] ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105" />
                         <div className="absolute bottom-0 left-0 p-8 w-full z-20">
                             <h3 className="text-primary text-3xl font-serif mb-2">Editorial Glamour</h3>
-                            <p className="text-primary/80 font-light text-sm max-w-xs leading-relaxed">Striking, creative looks crafted for modern high-fashion aesthetics, studio lighting, and elite events.</p>
+                            <p className="text-primary/80 font-light text-sm max-w-xs leading-relaxed">Bold, precise looks made for the camera — editorials, runways, and events.</p>
                         </div>
                     </div>
                 </div>
@@ -181,13 +179,13 @@ export default function HomeClient() {
             <section className="py-40 px-6 md:px-12 bg-primary text-white text-center relative z-20 flex flex-col items-center justify-center">
                 <div className="max-w-4xl mx-auto space-y-12">
                     <p className="text-2xl md:text-4xl font-serif font-light leading-relaxed text-balance text-white/90">
-                        "I felt like the absolute most elevated version of myself. Oge's attention to my bone structure and skin undertones was a masterclass in enhancing natural beauty."
+                        "I looked like myself — just the best version I've ever seen. She noticed things about my face I wouldn't have thought to mention."
                     </p>
-                    <p className="text-xs tracking-[0.2em] uppercase font-semibold text-accent">— Elena V., Vogue Bride</p>
+                    <p className="text-xs tracking-[0.2em] uppercase font-semibold text-accent">— Elena V., Bride</p>
                 </div>
 
                 <div className="mt-40 space-y-8 flex flex-col items-center">
-                    <h2 className="text-5xl md:text-7xl font-serif">Your legacy in portraits starts here.</h2>
+                    <h2 className="text-5xl md:text-7xl font-serif">Ready to book your session?</h2>
                     <Link
                         href="/contact"
                         className="group flex items-center justify-center gap-4 text-xs font-medium uppercase tracking-[0.2em] relative"

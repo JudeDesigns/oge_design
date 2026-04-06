@@ -16,10 +16,10 @@ export default function ContactClient() {
                     </h1>
                     <div className="space-y-6">
                         <p className="text-secondary text-sm font-light max-w-sm leading-relaxed">
-                            Your legacy begins with a conversation. Whether you are inquiring about a bridal booking 12 months in advance, or a high-fashion editorial shoot next week, we treat every inquiry with the utmost priority.
+                            Whether you're planning a wedding, a shoot, or an event, reach out early — dates fill up fast. Fill in the form and I'll get back to you within 24–48 hours.
                         </p>
                         <p className="text-secondary text-sm font-light max-w-sm leading-relaxed">
-                            Due to high demand, dates are secured on a first-come, first-served retainer basis. Please provide comprehensive event details below, and our studio coordinator will reach out within 24–48 hours to discuss logistics and scheduling.
+                            Dates are held on a first-come basis. The more detail you can share about your event, the better I can prepare for our first conversation.
                         </p>
                     </div>
 
